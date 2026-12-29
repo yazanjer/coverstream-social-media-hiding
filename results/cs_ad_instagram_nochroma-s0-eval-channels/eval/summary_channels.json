@@ -1,0 +1,51 @@
+{
+ "run": "cs_ad_instagram_nochroma-s0",
+ "step": 2000,
+ "summary": {
+  "coco|fidelity": {
+   "stego_psnr": 36.52850555801392,
+   "stego_ssim": 0.9382741792798043,
+   "stego_lpips": 0.004659622336097527,
+   "stego_linf": 20.719001428604127,
+   "n": 1000
+  },
+  "coco|instagram|rs64": {
+   "bitacc": 0.8684287109375,
+   "msg_success": 0.0,
+   "n": 1000
+  },
+  "coco|jpeg75|rs64": {
+   "bitacc": 0.75223046875,
+   "msg_success": 0.0,
+   "n": 1000
+  },
+  "coco|png|rs64": {
+   "bitacc": 0.9998994140625,
+   "msg_success": 1.0,
+   "n": 1000
+  },
+  "div2k_hr|fidelity": {
+   "stego_psnr": 36.56418258666992,
+   "stego_ssim": 0.9760548424720764,
+   "stego_lpips": 0.10060180008411407,
+   "stego_linf": 21.120002450942994,
+   "n": 100
+  },
+  "div2k_hr|instagram|rs64": {
+   "bitacc": 0.999833984375,
+   "msg_success": 1.0,
+   "n": 100
+  },
+  "div2k_hr|jpeg75|rs64": {
+   "bitacc": 0.99984375,
+   "msg_success": 1.0,
+   "n": 100
+  },
+  "div2k_hr|png|rs64": {
+   "bitacc": 0.999873046875,
+   "msg_success": 1.0,
+   "n": 100
+  }
+ },
+ "hours": 0.046608442399236893
+}

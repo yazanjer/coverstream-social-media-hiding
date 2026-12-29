@@ -1,0 +1,5 @@
+# Ablation: fixed objective weights (no Pareto head), otherwise identical to cs_bb.
+run: cs_bb_fixed
+inherit: cs_bb.yaml
+model: {pareto: false}
+pareto: {sample: false}

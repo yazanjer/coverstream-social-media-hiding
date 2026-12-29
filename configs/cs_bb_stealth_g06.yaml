@@ -1,0 +1,3 @@
+# Detection of cs_bb_stealth at w = (0.2, 0.2, 0.6) (evaluation only)
+inherit: cs_bb_stealth.yaml
+detect: {w: [0.2, 0.2, 0.6]}

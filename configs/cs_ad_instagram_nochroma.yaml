@@ -1,0 +1,4 @@
+# Simulator ablation: Instagram adapter trained without the 'chroma' component.
+run: cs_ad_instagram_nochroma
+inherit: cs_ad_instagram.yaml
+channel: {disabled: [chroma]}

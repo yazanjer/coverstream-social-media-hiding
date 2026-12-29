@@ -1,0 +1,51 @@
+{
+ "run": "cs_ad_whatsapp-s1",
+ "step": 1000,
+ "summary": {
+  "coco|fidelity": {
+   "stego_psnr": 40.189664402008056,
+   "stego_ssim": 0.9741091484427452,
+   "stego_lpips": 0.003302953418693505,
+   "stego_linf": 20.338001459121703,
+   "n": 1000
+  },
+  "coco|jpeg75|rs64": {
+   "bitacc": 0.9721220703125,
+   "msg_success": 0.788,
+   "n": 1000
+  },
+  "coco|png|rs64": {
+   "bitacc": 0.9999755859375,
+   "msg_success": 1.0,
+   "n": 1000
+  },
+  "coco|whatsapp|rs64": {
+   "bitacc": 0.9827021484375,
+   "msg_success": 0.895,
+   "n": 1000
+  },
+  "div2k_hr|fidelity": {
+   "stego_psnr": 39.807385215759275,
+   "stego_ssim": 0.9868514233827591,
+   "stego_lpips": 0.03693065711762756,
+   "stego_linf": 23.310003719329835,
+   "n": 100
+  },
+  "div2k_hr|jpeg75|rs64": {
+   "bitacc": 0.999951171875,
+   "msg_success": 1.0,
+   "n": 100
+  },
+  "div2k_hr|png|rs64": {
+   "bitacc": 0.999970703125,
+   "msg_success": 1.0,
+   "n": 100
+  },
+  "div2k_hr|whatsapp|rs64": {
+   "bitacc": 0.999970703125,
+   "msg_success": 1.0,
+   "n": 100
+  }
+ },
+ "hours": 0.030995087358686658
+}

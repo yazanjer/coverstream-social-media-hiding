@@ -1,0 +1,33 @@
+# Shared recipe for every E-III run (frozen in PREREGISTRATION.md before the first GPU launch).
+seed: 0
+precision: bf16
+deterministic: false
+cudnn_benchmark: true
+lpips_pretrained: true
+profiles: null            # null -> calib/platforms.json
+model: {n_bits: 1024, pareto: true, residual_bound: 0.0}
+loss: {bits: 1.0, quality: 1.0, mse_scale: 100.0, lpips: 1.0, det: 0.1}
+pareto: {sample: true}
+disc_lr: 1.0e-4
+train:
+  size: 256
+  batch: 16
+  lr: 3.0e-4
+  lr_min: 3.0e-6
+  warmup: 500
+  weight_decay: 1.0e-4
+  betas: [0.9, 0.999]
+  clip: 1.0
+  workers: 8
+  log_every: 200
+  curriculum: {hold: 1000, ramp: 2000}
+val:
+  every: 1000
+  images: 256
+  batch: 16
+  patience_evals: 10
+eval: {checkpoint: best, coco_images: 1000, hr_images: 100, hr_size: 1024, nsym: [32, 64, 96], jpeg: [90, 75, 50],
+       pareto_images: 200}
+detect: {train_images: 4000, epochs: 20, payload: aes}
+latency: {reps: 50, size: 512, images: 500, prune_ratio: 0.3, finetune_steps: 1000, finetune_images: 4000,
+          calib_images: 128, int8_images: 200, cpu_threads: 8}

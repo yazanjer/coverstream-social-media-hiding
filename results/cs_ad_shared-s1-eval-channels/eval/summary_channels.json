@@ -1,0 +1,81 @@
+{
+ "run": "cs_ad_shared-s1",
+ "step": 2000,
+ "summary": {
+  "coco|fidelity": {
+   "stego_psnr": 40.08458441925049,
+   "stego_ssim": 0.9731647883057595,
+   "stego_lpips": 0.00329167586308904,
+   "stego_linf": 21.108001467704774,
+   "n": 1000
+  },
+  "coco|instagram|rs64": {
+   "bitacc": 0.982607421875,
+   "msg_success": 0.953,
+   "n": 1000
+  },
+  "coco|jpeg75|rs64": {
+   "bitacc": 0.976046875,
+   "msg_success": 0.847,
+   "n": 1000
+  },
+  "coco|png|rs64": {
+   "bitacc": 0.9999951171875,
+   "msg_success": 1.0,
+   "n": 1000
+  },
+  "coco|telegram|rs64": {
+   "bitacc": 0.9812265625,
+   "msg_success": 0.905,
+   "n": 1000
+  },
+  "coco|twitter|rs64": {
+   "bitacc": 0.9886630859375,
+   "msg_success": 0.982,
+   "n": 1000
+  },
+  "coco|whatsapp|rs64": {
+   "bitacc": 0.985736328125,
+   "msg_success": 0.925,
+   "n": 1000
+  },
+  "div2k_hr|fidelity": {
+   "stego_psnr": 39.4469856262207,
+   "stego_ssim": 0.9861465436220169,
+   "stego_lpips": 0.04046753351576626,
+   "stego_linf": 24.940003299713133,
+   "n": 100
+  },
+  "div2k_hr|instagram|rs64": {
+   "bitacc": 0.999990234375,
+   "msg_success": 1.0,
+   "n": 100
+  },
+  "div2k_hr|jpeg75|rs64": {
+   "bitacc": 0.999990234375,
+   "msg_success": 1.0,
+   "n": 100
+  },
+  "div2k_hr|png|rs64": {
+   "bitacc": 1.0,
+   "msg_success": 1.0,
+   "n": 100
+  },
+  "div2k_hr|telegram|rs64": {
+   "bitacc": 0.999990234375,
+   "msg_success": 1.0,
+   "n": 100
+  },
+  "div2k_hr|twitter|rs64": {
+   "bitacc": 1.0,
+   "msg_success": 1.0,
+   "n": 100
+  },
+  "div2k_hr|whatsapp|rs64": {
+   "bitacc": 0.999990234375,
+   "msg_success": 1.0,
+   "n": 100
+  }
+ },
+ "hours": 0.08208696087201436
+}

@@ -1,0 +1,40 @@
+{
+ "run": "cs_bb-s0",
+ "step": 5000,
+ "gpu": "NVIDIA A40",
+ "size": 512,
+ "enc_fp32_ms": 31.127965543419123,
+ "enc_bf16_ms": 25.216970941983163,
+ "dec_fp32_ms": 9.430934442207217,
+ "dec_bf16_ms": 8.55577108450234,
+ "params_dec_fp32": 9924340,
+ "acc_fp32": {
+  "jpeg75": 0.95194921875,
+  "instagram": 0.955521484375,
+  "twitter": 0.96541015625,
+  "whatsapp": 0.948328125,
+  "facebook": 0.955806640625,
+  "telegram": 0.964666015625
+ },
+ "params_dec_pruned": 4597174,
+ "acc_pruned": {
+  "jpeg75": 0.94955078125,
+  "instagram": 0.953408203125,
+  "twitter": 0.96452734375,
+  "whatsapp": 0.94565234375,
+  "facebook": 0.9535078125,
+  "telegram": 0.963685546875
+ },
+ "dec_pruned_fp32_ms": 5.723647540435195,
+ "dec_pruned_fp32_cpu_ms": 88.26578466687351,
+ "dec_pruned_int8_cpu_ms": 38.19500049576163,
+ "acc_pruned_int8": {
+  "jpeg75": 0.499296875,
+  "instagram": 0.499228515625,
+  "twitter": 0.498857421875,
+  "whatsapp": 0.4994677734375,
+  "facebook": 0.4991552734375,
+  "telegram": 0.499931640625
+ },
+ "cpu_threads": 8
+}

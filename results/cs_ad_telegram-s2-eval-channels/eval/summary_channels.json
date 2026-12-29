@@ -1,0 +1,51 @@
+{
+ "run": "cs_ad_telegram-s2",
+ "step": 2500,
+ "summary": {
+  "coco|fidelity": {
+   "stego_psnr": 39.401661861419676,
+   "stego_ssim": 0.9737090293169022,
+   "stego_lpips": 0.0026995270059560427,
+   "stego_linf": 22.861001688957213,
+   "n": 1000
+  },
+  "coco|jpeg75|rs64": {
+   "bitacc": 0.9592919921875,
+   "msg_success": 0.607,
+   "n": 1000
+  },
+  "coco|png|rs64": {
+   "bitacc": 0.999984375,
+   "msg_success": 1.0,
+   "n": 1000
+  },
+  "coco|telegram|rs64": {
+   "bitacc": 0.968779296875,
+   "msg_success": 0.713,
+   "n": 1000
+  },
+  "div2k_hr|fidelity": {
+   "stego_psnr": 38.446673278808596,
+   "stego_ssim": 0.9859697240591049,
+   "stego_lpips": 0.05501486342400312,
+   "stego_linf": 25.340003080368042,
+   "n": 100
+  },
+  "div2k_hr|jpeg75|rs64": {
+   "bitacc": 0.9999609375,
+   "msg_success": 1.0,
+   "n": 100
+  },
+  "div2k_hr|png|rs64": {
+   "bitacc": 0.999970703125,
+   "msg_success": 1.0,
+   "n": 100
+  },
+  "div2k_hr|telegram|rs64": {
+   "bitacc": 0.9999609375,
+   "msg_success": 1.0,
+   "n": 100
+  }
+ },
+ "hours": 0.060554706388049655
+}

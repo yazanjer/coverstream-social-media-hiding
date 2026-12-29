@@ -1,0 +1,4 @@
+# Ablation: backbone trained from scratch (no paper-1 initialisation).
+run: cs_bb_scratch
+inherit: cs_bb.yaml
+init: {p1_weights: null}

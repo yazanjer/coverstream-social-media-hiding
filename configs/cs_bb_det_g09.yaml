@@ -1,0 +1,3 @@
+# Detection of cs_bb at preference w = [0.05, 0.05, 0.9] (evaluation only; same run as cs_bb)
+inherit: cs_bb.yaml
+detect: {w: [0.05, 0.05, 0.9]}

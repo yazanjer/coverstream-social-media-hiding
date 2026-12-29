@@ -1,0 +1,6 @@
+# Probe (18 Dec 2026, exploratory, labelled as such): backbone with a 10x detectability weight and a 3x stronger
+# pixel-fidelity term, after fresh SRNet reached AUC 1.0 on cs_bb at every preference vector.
+run: cs_bb_stealth
+inherit: cs_bb.yaml
+loss: {bits: 1.0, quality: 1.0, mse_scale: 300.0, lpips: 1.0, det: 1.0}
+disc_lr: 2.0e-4

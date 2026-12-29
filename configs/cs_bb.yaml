@@ -1,0 +1,9 @@
+# Stage 1: bit-payload backbone from paper-1 TransXFuse N=1 (seed-matched), generic channel pool.
+run: cs_bb
+inherit: cs_base.yaml
+stage: backbone
+profiles: calib/platforms_provisional.json   # validation only (checkpoint selection); see PREREGISTRATION 9
+init: {p1_weights: "{ckpt}/p1/e1_txf_n1-s{seed}/best.pt"}
+channel: {platform: generic, upload_scales: [1, 2, 4]}
+train: {steps: 10000}
+val: {channels: [jpeg75, instagram, twitter, whatsapp, telegram]}

@@ -1,0 +1,4 @@
+# Simulator ablation: Instagram adapter trained without the 'sharpen' component.
+run: cs_ad_instagram_nosharpen
+inherit: cs_ad_instagram.yaml
+channel: {disabled: [sharpen]}

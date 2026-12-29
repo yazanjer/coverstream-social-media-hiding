@@ -1,0 +1,4 @@
+# Simulator ablation: Instagram adapter trained without the 'tone' component.
+run: cs_ad_instagram_notone
+inherit: cs_ad_instagram.yaml
+channel: {disabled: [tone]}

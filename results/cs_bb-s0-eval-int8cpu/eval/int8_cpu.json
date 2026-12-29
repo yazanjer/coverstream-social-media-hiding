@@ -1,0 +1,81 @@
+{
+ "run": "cs_bb-s0",
+ "step": 5000,
+ "n_images": 136,
+ "cpu_threads": 4,
+ "variants": {
+  "fp32": {
+   "fp32_modules": null,
+   "bitacc": {
+    "png": 0.999992847442627,
+    "jpeg75": 0.9513370394706726,
+    "facebook": 0.950934886932373,
+    "instagram": 0.9563347101211548,
+    "telegram": 0.9569379091262817,
+    "twitter": 0.9644416570663452,
+    "whatsapp": 0.9643195867538452
+   },
+   "cpu_ms": 323.25452700001733
+  },
+  "int8_all": {
+   "fp32_modules": [],
+   "bitacc": {
+    "png": 0.5000718235969543,
+    "jpeg75": 0.5000718235969543,
+    "facebook": 0.5000718235969543,
+    "instagram": 0.5000718235969543,
+    "telegram": 0.5000718235969543,
+    "twitter": 0.5000718235969543,
+    "whatsapp": 0.5000718235969543
+   },
+   "cpu_ms": 62.44633500000418
+  },
+  "int8_fp32_decoder": {
+   "fp32_modules": [
+    "reveal_net.decoder"
+   ],
+   "bitacc": {
+    "png": 0.999992847442627,
+    "jpeg75": 0.9358484745025635,
+    "facebook": 0.9269732236862183,
+    "instagram": 0.9407097101211548,
+    "telegram": 0.9456140995025635,
+    "twitter": 0.9527803063392639,
+    "whatsapp": 0.9508846402168274
+   },
+   "cpu_ms": 132.0343289999073
+  },
+  "int8_fp32_encoder": {
+   "fp32_modules": [
+    "reveal_net.enc"
+   ],
+   "bitacc": {
+    "png": 0.999992847442627,
+    "jpeg75": 0.936394214630127,
+    "facebook": 0.9293571710586548,
+    "instagram": 0.9421530365943909,
+    "telegram": 0.9457145929336548,
+    "twitter": 0.9532757997512817,
+    "whatsapp": 0.9518396854400635
+   },
+   "cpu_ms": 123.6461784999392
+  },
+  "int8_fp32_reveal_net": {
+   "fp32_modules": [
+    "reveal_net"
+   ],
+   "bitacc": {
+    "png": 0.999992847442627,
+    "jpeg75": 0.951164722442627,
+    "facebook": 0.9505758881568909,
+    "instagram": 0.9560044407844543,
+    "telegram": 0.9566291570663452,
+    "twitter": 0.9642764925956726,
+    "whatsapp": 0.9640610814094543
+   },
+   "cpu_ms": 198.19487750010012
+  }
+ },
+ "commit": "af71548",
+ "test_images": "DIV2K valid 0884-0900 (17 images x 8 crops = 136, from paper-1 data pack part006)"
+}

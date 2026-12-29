@@ -1,0 +1,6 @@
+# Ablation: one adapter shared by the four platforms (mixture of their simulators).
+run: cs_ad_shared
+inherit: cs_ad_instagram.yaml
+channel: {platform: [instagram, twitter, whatsapp, telegram]}
+val: {channels: [instagram, twitter, whatsapp, telegram]}
+eval: {nsym: [64], channels: [png, jpeg75, instagram, twitter, whatsapp, telegram]}

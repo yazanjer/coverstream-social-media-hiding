@@ -1,0 +1,10 @@
+# Stage 2: frozen cs_bb backbone (same seed) + LoRA adapter for twitter.
+run: cs_ad_twitter
+inherit: cs_base.yaml
+stage: adapter
+init: {backbone_run: "cs_bb-s{seed}"}
+adapter: {rank: 8, alpha: 8.0}
+channel: {platform: twitter, upload_scales: [1, 2, 4]}
+train: {steps: 4000, lr: 5.0e-4, warmup: 200, curriculum: {hold: 0, ramp: 0}}
+val: {channels: [twitter], every: 500}
+eval: {nsym: [64], channels: [png, jpeg75, twitter]}

@@ -1,0 +1,10 @@
+{
+ "note": "PROVISIONAL profiles from commonly reported platform behaviour; NOT calibrated. Used only by the CPU tests and as a fallback. calibrate_fodb.py writes calib/platforms.json.",
+ "platforms": {
+  "instagram": {"crop": "center_square", "resize": {"max_side": 1080}, "jpeg": {"quality": [70, 85], "subsampling": "420"}},
+  "twitter":   {"resize": {"max_side": 4096}, "jpeg": {"quality": [85, 85], "subsampling": "420"}},
+  "whatsapp":  {"resize": {"max_side": 1600}, "jpeg": {"quality": [60, 80], "subsampling": "420"}},
+  "facebook":  {"resize": {"max_side": 2048}, "jpeg": {"quality": [71, 85], "subsampling": "420"}},
+  "telegram":  {"resize": {"max_side": 1280}, "jpeg": {"quality": [82, 87], "subsampling": "420"}}
+ }
+}
